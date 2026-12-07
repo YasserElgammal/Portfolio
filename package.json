@@ -11,7 +11,7 @@
         "bootstrap": "^5.3.3",
         "laravel-vite-plugin": "^1.2.0",
         "lodash": "^4.17.24",
-        "postcss": "^8.5.1",
+        "postcss": "^8.5.23",
         "sass": "~1.83.4",
         "vite": "^6.0.7"
     }
